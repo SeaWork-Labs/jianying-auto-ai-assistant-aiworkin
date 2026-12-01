@@ -1,0 +1,23 @@
+{
+  "aipdd": {
+    "baseUrl": "https://api.aipdd.work",
+    "apiKey": "在此填入你在 app.aipdd.work「全局设置 → API Key 管理」生成的 Key",
+    "defaults": {
+      "llm": "ap-deepseek-v4-flash",
+      "image": "ap-qwen-image-2.1",
+      "imageEdit": "ap-image-2.0",
+      "video": "ap-minimax-h3",
+      "tts": "ap-indextts-2",
+      "asr": "ap-funasr",
+      "embedding": "ap-qwen3-embedding:0.6b"
+    }
+  },
+  "dramaAgent": {
+    "enabled": false,
+    "apiUrl": "http://localhost:8780",
+    "ceOwner": "设为 \"1\" 时以本机 CE owner 身份调用（仅允许 loopback 地址，免 token）",
+    "agentToken": "留空。如走 token 模式，填 Drama Agent「Settings → API Keys」生成的 st- Key；仅存本机 config.json，发布包必须排除 config.json",
+    "projectId": "留空可选：默认项目 ID，MCP 工具调用时可省略 project_id",
+    "releasesUrl": "https://github.com/liujh0729-jpg/aipdd-drama-agent/releases"
+  }
+}
